@@ -1,13 +1,44 @@
-# vevio
+<p align="center">
+  <img src="assets/vevio-banner.svg" alt="VEVIO — a quieter space for music" width="100%">
+</p>
 
-vevio is a free, ad-free music player for Windows. Explore music from supported sources, follow lyrics where available, and import public Spotify playlist metadata to find playable matches from other providers.
+<p align="center">
+  <strong>A free, ad-free music player for Windows.</strong><br>
+  Music, playlists and lyrics in one place.
+</p>
+
+<p align="center">
+  <a href="https://github.com/xelor7/vevio/releases"><strong>Releases</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/xelor7/vevio/issues">Support</a>
+  &nbsp; · &nbsp;
+  <a href="SECURITY.md">Security</a>
+</p>
+
+---
+
+## Music, without the noise
+
+vevio is a Windows music player designed around a simple idea: make it easy to find something to play and enjoy it without ads. Search, playlists, artwork and lyrics come together in a listening space that stays out of the way.
+
+The first public release is planned as **1.0.0**. Features, system requirements and installation details will be confirmed in its release notes.
 
 ## Download
 
-Download the latest Windows release from this repository's Releases page. Extract the full archive and open `vevio.exe`, keeping the included files together. Edge WebView2 Runtime is required.
+Windows is the only planned platform for the initial release. When version 1.0.0 is published, the download and setup instructions will be available on the [Releases page](https://github.com/xelor7/vevio/releases).
 
-## Notes
+Only download vevio from a release you trust. Keep any files included with the application together, and follow the instructions provided with that release.
 
-Availability, playback and audio quality depend on the source and region. Spotify imports use playlist metadata; audio comes from separately available matching providers. Not every song or playlist can be matched, and public playlist imports may be incomplete. Lyrics availability varies. vevio does not provide licensed Dolby Atmos playback.
+## Music and playlists
 
-The account service is maintained separately. Do not publish credentials, private signing keys, user data or service configuration in this repository.
+vevio is being built to bring music discovery, playback and playlist organization together. Source availability, playback quality, lyrics and playlist compatibility can vary. Spotify playlist imports, where supported, use playlist information to find recordings on available services; they do not imply direct Spotify audio playback.
+
+## Support
+
+Found a problem or have a suggestion? [Open an issue](https://github.com/xelor7/vevio/issues/new/choose) with your Windows version, the vevio version and enough detail to reproduce it. Please leave passwords, access tokens and personal information out of reports.
+
+For security concerns, use [private vulnerability reporting](https://github.com/xelor7/vevio/security/advisories/new) rather than a public issue. See the [security policy](SECURITY.md).
+
+---
+
+<p align="center"><strong>vevio</strong><br><sub>Made for the moments you press play.</sub></p>

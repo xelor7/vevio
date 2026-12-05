@@ -1,0 +1,16 @@
+name: Feature request
+description: Suggest an improvement to vevio.
+title: "[Feature]: "
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to see?
+      description: Describe the feature and what it would help you do.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Add any examples or context that would help explain the idea.
