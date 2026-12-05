@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="360" viewBox="0 0 1400 360" role="img" aria-labelledby="title description">
-<title id="title">VEVIO</title><desc id="description">A quieter space for music.</desc>
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111019"/><stop offset="1" stop-color="#191426"/></linearGradient><radialGradient id="glow"><stop stop-color="#a88cf4" stop-opacity=".33"/><stop offset="1" stop-color="#a88cf4" stop-opacity="0"/></radialGradient><linearGradient id="line"><stop stop-color="#a88cf4" stop-opacity="0"/><stop offset=".5" stop-color="#cbb7ff" stop-opacity=".55"/><stop offset="1" stop-color="#a88cf4" stop-opacity="0"/></linearGradient></defs>
-<rect width="1400" height="360" rx="24" fill="url(#bg)"/><ellipse cx="1130" cy="125" rx="390" ry="235" fill="url(#glow)"/>
-<g fill="none" stroke="#c8b4fc" opacity=".17"><circle cx="1174" cy="182" r="108"/><circle cx="1174" cy="182" r="146"/><circle cx="1174" cy="182" r="186"/></g><circle cx="1174" cy="182" r="3" fill="#d8caff"/>
-<g fill="#e8e1f9" font-family="Arial, sans-serif"><text x="84" y="155" font-size="70" font-weight="700" letter-spacing="11">VEVIO</text><text x="87" y="214" font-size="20" letter-spacing="3" fill="#b5a9c9">A QUIETER SPACE FOR MUSIC</text><text x="87" y="300" font-size="13" letter-spacing="3" fill="#81758f">WINDOWS  /  FREE  /  AD-FREE</text></g><rect x="84" y="237" width="430" height="1" fill="url(#line)"/>
-</svg>
