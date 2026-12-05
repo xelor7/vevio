@@ -14,6 +14,8 @@
   &nbsp;&nbsp; / &nbsp;&nbsp;
   <a href="docs/faq.md">FAQ</a>
   &nbsp;&nbsp; / &nbsp;&nbsp;
+  <a href="https://dsc.gg/xelor">Discord</a>
+  &nbsp;&nbsp; / &nbsp;&nbsp;
   <a href="https://github.com/xelor7/vevio/issues">Support</a>
 </p>
 
@@ -46,6 +48,16 @@ The first public release is being prepared. The [Releases page](https://github.c
 ## Playlists & music sources
 
 vevio is being built with playlist import and music discovery in mind. Where Spotify playlist import is supported, vevio uses playlist information to find matching recordings on available services; it does not provide direct Spotify audio playback. Track availability, matches and quality depend on the source. See the [FAQ](docs/faq.md) for more.
+
+<br>
+
+## Better together.
+
+Join the community to talk music, share ideas and follow along as vevio grows.
+
+<p align="center">
+  <a href="https://dsc.gg/xelor"><img src="assets/vevio-discord.png" alt="Join the vevio Discord — dsc.gg/xelor" width="100%"></a>
+</p>
 
 <br>
 
