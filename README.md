@@ -3,47 +3,56 @@
 </p>
 
 <p align="center">
-  <strong>Music deserves a better space.</strong><br>
-  A free, ad-free music player, made for Windows.
+  <strong>A little more room for the music.</strong><br>
+  A free, ad-free music player for Windows.
 </p>
 
 <p align="center">
-  <a href="https://github.com/xelor7/vevio/releases"><strong>Download for Windows</strong></a>
+  <a href="https://github.com/xelor7/vevio/releases"><strong>Releases</strong></a>
   &nbsp;&nbsp; / &nbsp;&nbsp;
-  <a href="https://github.com/xelor7/vevio/issues">Get support</a>
+  <a href="docs/getting-started.md">Getting started</a>
+  &nbsp;&nbsp; / &nbsp;&nbsp;
+  <a href="docs/faq.md">FAQ</a>
+  &nbsp;&nbsp; / &nbsp;&nbsp;
+  <a href="https://github.com/xelor7/vevio/issues">Support</a>
 </p>
 
 <br>
 
-## Made for the way you listen
+## Music, without the noise.
 
-vevio brings music discovery and playlists into one considered space. A clean interface, the music you love, and nothing to get between you and the next song.
+vevio is built around a simple idea: listening should feel effortless. A focused space for discovering music, spending time with your playlists, and getting back to what you came for.
 
 <table>
   <tr>
-    <td><strong>01 &nbsp; Music first</strong><br><sub>Find something to play and settle in.</sub></td>
-    <td><strong>02 &nbsp; Your playlists</strong><br><sub>Keep the music that matters close.</sub></td>
-    <td><strong>03 &nbsp; No ads</strong><br><sub>Free to use, without the interruptions.</sub></td>
+    <td width="33%"><strong>01 / LISTEN</strong><br><br>Music comes first. Find something you love and let it play.</td>
+    <td width="33%"><strong>02 / MAKE IT YOURS</strong><br><br>A home for the playlists and tracks that matter to you.</td>
+    <td width="33%"><strong>03 / NO INTERRUPTIONS</strong><br><br>Free to use and designed without ads.</td>
   </tr>
 </table>
 
-## Get vevio
+<br>
 
-**Windows** &nbsp; · &nbsp; First release: **1.0.0**
+## Your next listen starts here.
 
-The first public release is being prepared. Once it's ready, you'll find the download, system requirements and setup instructions on the [Releases page](https://github.com/xelor7/vevio/releases).
+**Windows** &nbsp; / &nbsp; **First release: 1.0.0**
 
-Download only from a source you trust, and follow the instructions included with the release.
+The first public release is being prepared. The [Releases page](https://github.com/xelor7/vevio/releases) will have the download, release notes, system requirements and setup instructions once it's published.
 
-## Playlists and sources
+**New to vevio?** Start with the [Windows guide](docs/getting-started.md).<br>
+**Something not working?** See [troubleshooting](docs/troubleshooting.md) or [open an issue](https://github.com/xelor7/vevio/issues/new/choose).
 
-vevio is being built with music discovery and playlist import in mind. Where Spotify playlist import is supported, playlist information is used to find tracks on available services; it does not provide direct Spotify audio playback. Availability and matching can vary by source.
-
-## Need a hand?
-
-If you run into a problem or have an idea for vevio, [open an issue](https://github.com/xelor7/vevio/issues/new/choose). Include your Windows version and vevio version when reporting a bug. Please don't post passwords, access tokens or personal information.
+> vevio is currently being prepared for Windows. Details and capabilities may change before the first release.
 
 <br>
 
-<p align="center"><img src="assets/vevio-rpc.gif" alt="vevio emblem" width="80"></p>
+## Playlists & music sources
+
+vevio is being built with playlist import and music discovery in mind. Where Spotify playlist import is supported, vevio uses playlist information to find matching recordings on available services; it does not provide direct Spotify audio playback. Track availability, matches and quality depend on the source. See the [FAQ](docs/faq.md) for more.
+
+<br>
+
+---
+
+<p align="center"><img src="assets/vevio-rpc.gif" alt="vevio emblem" width="88"></p>
 <p align="center"><strong>vevio</strong><br><sub>Made for the moments you press play.</sub></p>
