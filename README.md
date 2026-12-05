@@ -39,9 +39,6 @@ vevio is built around a simple idea: listening should feel effortless. A focused
 
 The first public release is being prepared. The [Releases page](https://github.com/xelor7/vevio/releases) will have the download, release notes, system requirements and setup instructions once it's published.
 
-**New to vevio?** Start with the [Windows guide](docs/getting-started.md).<br>
-**Something not working?** See [troubleshooting](docs/troubleshooting.md) or [open an issue](https://github.com/xelor7/vevio/issues/new/choose).
-
 > vevio is currently being prepared for Windows. Details and capabilities may change before the first release.
 
 <br>
